@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programming\\C# Itstep\\dz10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C49F650-AFB3-4917-B09B-FF36B39C47C2}|dz10\\dz10.csproj|d:\\programming\\c# itstep\\dz10\\dz10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C49F650-AFB3-4917-B09B-FF36B39C47C2}|dz10\\dz10.csproj|solutionrelative:dz10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C49F650-AFB3-4917-B09B-FF36B39C47C2}|dz10\\dz10.csproj|d:\\programming\\c# itstep\\dz10\\dz10\\priorityqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C49F650-AFB3-4917-B09B-FF36B39C47C2}|dz10\\dz10.csproj|solutionrelative:dz10\\priorityqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PriorityQueue.cs",
+              "DocumentMoniker": "D:\\Programming\\C# Itstep\\dz10\\dz10\\PriorityQueue.cs",
+              "RelativeDocumentMoniker": "dz10\\PriorityQueue.cs",
+              "ToolTip": "D:\\Programming\\C# Itstep\\dz10\\dz10\\PriorityQueue.cs",
+              "RelativeToolTip": "dz10\\PriorityQueue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T02:29:54.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Programming\\C# Itstep\\dz10\\dz10\\Program.cs",
+              "RelativeDocumentMoniker": "dz10\\Program.cs",
+              "ToolTip": "D:\\Programming\\C# Itstep\\dz10\\dz10\\Program.cs",
+              "RelativeToolTip": "dz10\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T02:16:29.525Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

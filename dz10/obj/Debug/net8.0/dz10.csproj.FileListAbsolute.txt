@@ -1,0 +1,14 @@
+D:\Programming\C# Itstep\dz10\dz10\bin\Debug\net8.0\dz10.exe
+D:\Programming\C# Itstep\dz10\dz10\bin\Debug\net8.0\dz10.deps.json
+D:\Programming\C# Itstep\dz10\dz10\bin\Debug\net8.0\dz10.runtimeconfig.json
+D:\Programming\C# Itstep\dz10\dz10\bin\Debug\net8.0\dz10.dll
+D:\Programming\C# Itstep\dz10\dz10\bin\Debug\net8.0\dz10.pdb
+D:\Programming\C# Itstep\dz10\dz10\obj\Debug\net8.0\dz10.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming\C# Itstep\dz10\dz10\obj\Debug\net8.0\dz10.AssemblyInfoInputs.cache
+D:\Programming\C# Itstep\dz10\dz10\obj\Debug\net8.0\dz10.AssemblyInfo.cs
+D:\Programming\C# Itstep\dz10\dz10\obj\Debug\net8.0\dz10.csproj.CoreCompileInputs.cache
+D:\Programming\C# Itstep\dz10\dz10\obj\Debug\net8.0\dz10.dll
+D:\Programming\C# Itstep\dz10\dz10\obj\Debug\net8.0\refint\dz10.dll
+D:\Programming\C# Itstep\dz10\dz10\obj\Debug\net8.0\dz10.pdb
+D:\Programming\C# Itstep\dz10\dz10\obj\Debug\net8.0\dz10.genruntimeconfig.cache
+D:\Programming\C# Itstep\dz10\dz10\obj\Debug\net8.0\ref\dz10.dll
